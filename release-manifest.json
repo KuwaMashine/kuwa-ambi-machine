@@ -1,0 +1,18 @@
+{
+  "release": "2026-12-03",
+  "devices": [
+    {
+      "old": "EMUK Ambi-Machine 0.1.amxd",
+      "name": "Kuwa Ambi-Machine 0.1.amxd",
+      "title": "Ambi-Machine",
+      "slug": "ambi-machine",
+      "group": "sound-lab",
+      "published_before_sha256": "036f941970e5517cd1fa7cd97470546e5b3f130792480282863d91e5acc9a27d",
+      "sha256": "7f981a31877eb47e8cb3116c1a7cb939a24e6ea29b6633d4e6ffc93ad13d35c2",
+      "bytes": 218315,
+      "repository": "kuwa-ambi-machine",
+      "parameter_identity_preserved": true,
+      "embedded_support_code_preserved": true
+    }
+  ]
+}
